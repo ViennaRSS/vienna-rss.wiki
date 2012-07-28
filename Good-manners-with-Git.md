@@ -65,7 +65,7 @@ _With our approach_ : since you only merge stuff from the main repository into y
 
 ### Variant
 
-My opinion is that use of the git-up script simplifies it a bit :
+My opinion is that use of the [git-up](https://gist.github.com/3194807) script simplifies it a bit :
 
 * Make a branch from your master, and make sure it is up to date with the main repository  
  	`git checkout -b <branchname> master`  
