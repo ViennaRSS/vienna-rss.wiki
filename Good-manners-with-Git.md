@@ -8,8 +8,11 @@ Once this is done, your code changes will be checked over, tested and then merge
 
 Here are some Pull Request Rules
 
-* __Always__ use Pull Request. Do not push your own commits to the main repository.
-* After creating a Pull Request, do not merge it yourself.
+* __Always__ use Pull Request. Do not push your own commits to ViennaRSS main repository, even if you have write access to it.
+* After creating a Pull Request, be patient ; do not merge it yourself immediately, even if you have write access to ViennaRSS main repository.
+    + It's much better to leave other committers do the merge.
+    + If you have write access to ViennaRSS main directory, give at least 7 days for others to comment or object before merging.
+    + The only exception to this rule is for increasing build reference number in order to deliver a BETA binary.
 * After you merged a pull request, close or comment on related issues (if appropriate). They are often linked in the pull request itself.
 
 
@@ -63,7 +66,7 @@ If you did already commit things that you want separate later, you can just do a
 _Problem_ : If your commits are cherry-picked by a maintainer, it creates new commits. If you merge these commits back into the branch where they came from, Github gets confused and thinks your original commits should still be merged, even though they are already in the main repository.  
 _With our approach_ : since you only merge stuff from the main repository into your master branch, this also isn't a problem.
 
-### Variant
+### Remark
 
 My opinion is that use of the [git-up](https://gist.github.com/3194807) script simplifies it a bit :
 
