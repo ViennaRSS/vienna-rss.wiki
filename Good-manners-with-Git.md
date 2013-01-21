@@ -27,6 +27,8 @@ Here are some Pull Request Rules
 
 There are often problems with Git and Github on getting the correct commits into a pull request. Here is a good workflow (and a variant from it). The most important principle is to never directly merge into your own master branch, but to rebase your master branch from ViennaRSS main directory.
 
+### One time setup
+
 * Fork on GitHub  
      click the big "Fork" button on https://github.com/ViennaRSS/vienna-rss
 * Clone you own fork  
@@ -34,6 +36,9 @@ There are often problems with Git and Github on getting the correct commits into
 * Add a remote (called ViennaRSS) linking to the main repository  
      `cd vienna-rss`  
      `git remote add ViennaRSS git@github.com:ViennaRSS/vienna-rss.git`
+
+### Day to day work
+
 * __Always keep the master branch clean. Never do any work/commits there.__
 * Instead, only pull in changes from ViennaRSS/ViennaRSS with --rebase  
      `git pull --rebase ViennaRSS master`
@@ -57,7 +62,7 @@ There are often problems with Git and Github on getting the correct commits into
 __=> Don't merge your own changes back into your own master branch__
 
 
-Having all the changes in separate branches and never merging them directly into your own master branch seems complicated, but it takes takes care of a couple of frequent problems:
+Having all the changes in separate branches and never merging them directly into your own master branch seems complicated, but it takes care of a couple of frequent problems:
 
 _Problem_ : When you do a pull request on Github, it puts all the commits in the pull request. There is no way to separate commits that don't belong together.  
 _With our approach_ : since you are having only commits belonging together in any one branch, that's not a problem anymore. Each pull request can be directly merged by others into the main repository via the Github site, without any editing.  
