@@ -55,7 +55,7 @@ There are often problems with Git and Github on getting the correct commits into
      `git push origin :<branchname>`  
      `git branch -D <branchname>`
 * Pull the changes into your local master branch  
-    `git checkout master`
+    `git checkout master`  
     `git pull --rebase ViennaRSS master`
 * Rebase other _unpublished_ branches to the new master  
      `git checkout <otherBranch>`  
