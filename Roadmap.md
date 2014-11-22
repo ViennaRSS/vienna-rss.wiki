@@ -12,7 +12,7 @@ Some suggestions are:
 ## 3.1.x
 64-bit and 10.7 or 10.8 is the minimum requirement here. If we are keeping 3.0.x in decent shape then there is no reason we can't make 10.8 the minimum. This will make localisation much easier with the auto-layout enhancements. 
 Some suggestions are:
-* Auto-layout and [base internationalisation](https://developer.apple.com/library/mac/documentation/MacOSX/Conceptual/BPInternational/Introduction/Introduction.html)
+* Auto-layout and [Base Localisation](https://developer.apple.com/library/mac/documentation/MacOSX/Conceptual/BPInternational/Introduction/Introduction.html)
 * ARC
 * Modern Objective-C (2.0) syntax
 * Migrate from ASIHTTPRequest to AFNetworking
