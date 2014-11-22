@@ -20,6 +20,7 @@ Some suggestions are:
 * Package the XML parsing as a separate library?
 * Cocoapods for library management
 * Removal of PXListView
+* Unit tests
 
 ## 4.0.x 
 iOS version would be possible here if the MVVM re-factor is successful.
