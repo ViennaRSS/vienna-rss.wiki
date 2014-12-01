@@ -29,7 +29,7 @@ There are often problems with Git and Github on getting the correct commits into
 
 ### One time setup
 
-* Fork on GitHub  
+* [Fork on GitHub](https://github.com/ViennaRSS/vienna-rss/fork)  
      click the big "Fork" button on https://github.com/ViennaRSS/vienna-rss
 * Clone you own fork  
      `git clone git@github.com:<your_username>/vienna-rss.git` 
