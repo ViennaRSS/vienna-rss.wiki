@@ -36,6 +36,8 @@ There are often problems with Git and Github on getting the correct commits into
 * Add a remote (called ViennaRSS) linking to the main repository  
      `cd vienna-rss`  
      `git remote add ViennaRSS git@github.com:ViennaRSS/vienna-rss.git`
+* Initialise the git submodules (used for [MASPreferences](https://github.com/shpakovski/MASPreferences))<br />
+     `git submodule init`
 
 ### Day to day work
 
