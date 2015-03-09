@@ -18,7 +18,7 @@ The version field is used to determine if Vienna needs to perform an upgrade on 
 
 | Name | Version | Description |
 | --- | --- | --- |
-| version | 12 | The schema version number of this database. When the database schema is changed, this number is incremented.&nbsp;For Vienna 2.0, the schema version number is **12** and the minimum supported schema version is also **12**. |
+| version | 12 | The schema version number of this database. When the database schema is changed, this number is incremented. For Vienna 2.0, the schema version number is **12** and the minimum supported schema version is also **12**. |
 | last\_opened | 12 | The date when the database was last opened for writing. This is only used for informational purposes so the format is not specified or fixed. |
 | first\_folder | 14 | The ID of the folder at the root of the folder list when manual sorting is applied. |
 | folder\_sort | 15 | Specifies how the folders are sorted. There are two possible values:&nbsp;MA\_FolderSort\_Manual (0)MA\_FolderSort\_ByName (1)&nbsp;Prior to rev 14, this information was stored in the Vienna preferences file. |
@@ -170,11 +170,16 @@ Vienna creates an index on the Rss_Guids table using the folder_id column.
 ## Database Management
 
 Vienna uses a singleton Database object to manage access to the database. The following code obtains a reference to the database object:
-
-`Database * db = [Database sharedManager];`
+```Objective-C
+Database * db = [Database sharedManager];
+```
 
 Database operations are performed on an `FMDatabaseQueue` which is accessed through:
-`FMDatabaseQueue *queue = [[Database sharedManager] databaseQueue]`. For information on the `FMDatabaseQueue`, check the [FMDatabaseQueue Class Reference](https://ccgus.github.io/fmdb/html/Classes/FMDatabaseQueue.html)
+
+```Objective-C
+FMDatabaseQueue *queue = [[Database sharedManager] databaseQueue]
+```
+For information on the `FMDatabaseQueue`, check the [FMDatabaseQueue Class Reference](https://ccgus.github.io/fmdb/html/Classes/FMDatabaseQueue.html)
 
 The database management code is in both database.h and database.m in the Vienna source code.
 
