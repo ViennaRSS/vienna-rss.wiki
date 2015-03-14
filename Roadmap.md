@@ -16,7 +16,6 @@ Some suggestions are:
 * Migrate from ASIHTTPRequest to AFNetworking
 * [MVVM](https://en.wikipedia.org/wiki/Model_View_ViewModel) re-factor
 * Package the XML parsing as a separate library?
-* Cocoapods or [Carthage](https://github.com/Carthage/Carthage) for library management
 * Replace PXListView with an enhanced NSTableView
 * Unit tests
 
