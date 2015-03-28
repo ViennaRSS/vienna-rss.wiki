@@ -14,8 +14,8 @@ Some suggestions are:
 * ARC
 * Modern Objective-C (2.0) syntax
 * Migrate from ASIHTTPRequest to AFNetworking
-* [MVVM](https://en.wikipedia.org/wiki/Model_View_ViewModel) re-factor
-* Package the XML parsing as a separate library?
+* [MVVM](https://en.wikipedia.org/wiki/Model_View_ViewModel) re-factor (framework candidate : [ReactiveViewModel](https://github.com/ReactiveCocoa/ReactiveViewModel) - version 0.2 if we target 10.7+, version 0.3 if we target 10.8+)
+* Package the XML parsing as a separate library? (framework candidate : [Ono](https://github.com/mattt/Ono))
 * Replace PXListView with an enhanced NSTableView
 * Unit tests
 
