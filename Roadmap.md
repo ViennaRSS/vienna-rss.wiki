@@ -8,7 +8,7 @@ Suggest we re-factor as much as possible in the branch before creating 3.1.x. Th
 
 
 ## 3.1.x
-64-bit and 10.7 or 10.8 is the minimum requirement here. If we are keeping 3.0.x in decent shape then there is no reason we can't make 10.8 the minimum. This will make localisation much easier with the auto-layout enhancements. 
+64-bit and 10.8 is the minimum requirement here. This will make localisation much easier with the auto-layout enhancements. 
 Some suggestions are:
 * Auto-layout and [Base Localisation](https://developer.apple.com/library/mac/documentation/MacOSX/Conceptual/BPInternational/Introduction/Introduction.html)
 * ARC
@@ -16,8 +16,9 @@ Some suggestions are:
 * Migrate from ASIHTTPRequest to AFNetworking
 * [MVVM](https://en.wikipedia.org/wiki/Model_View_ViewModel) re-factor (framework candidate : [ReactiveViewModel](https://github.com/ReactiveCocoa/ReactiveViewModel) - version 0.2 if we target 10.7+, version 0.3 if we target 10.8+)
 * Package the XML parsing as a separate library? (framework candidate : [Ono](https://github.com/mattt/Ono))
-* Replace PXListView with an enhanced NSTableView
+* ~~Replace PXListView with an enhanced NSTableView~~ complete
 * Unit tests
+* ~~Remove JSONKit~~ complete
 
 ## 4.0.x 
 iOS version would be possible here if the MVVM re-factor is successful.
