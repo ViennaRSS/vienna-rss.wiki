@@ -8,10 +8,10 @@ Suggest we re-factor as much as possible in the branch before creating 3.1.x. Th
 
 
 ## 3.1.x
-64-bit and 10.9 is the minimum requirement here. This will make localisation much easier with the auto-layout enhancements. 
+64-bit and 10.8 is the minimum requirement here. This will make localisation much easier with the auto-layout enhancements. 
 Some suggestions are:
 * Auto-layout and [Base Localisation](https://developer.apple.com/library/mac/documentation/MacOSX/Conceptual/BPInternational/Introduction/Introduction.html)
-* ARC
+* ~~ARC~~ complete
 * Modern Objective-C (2.0) syntax
 * Migrate from ASIHTTPRequest to NSURLSession
 * [MVVM](https://en.wikipedia.org/wiki/Model_View_ViewModel) re-factor (framework candidate : [ReactiveViewModel](https://github.com/ReactiveCocoa/ReactiveViewModel) - version 0.2 if we target 10.7+, version 0.3 if we target 10.8+)
