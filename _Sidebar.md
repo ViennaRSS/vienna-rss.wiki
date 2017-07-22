@@ -1,1 +1,2 @@
-- [[Quick localisation of resources|Quick localisation of resources]]
+### Archive
+[[Quick localisation of resources|Quick localisation of resources]]
