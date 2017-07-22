@@ -12,7 +12,7 @@
    1. Select the Vienna project in Xcode's project navigator
    2. Select "Editor" → "Export For Localization…" in the menu
    3. Select "Include: Development Language Only" in the save panel
-3. Commit the exported en.xliff file to [Localizations/en.xliff](https://github.com/ViennaRSS/vienna-rss/Localizations/en.xliff)
+3. Commit the exported en.xliff file to [Localizations/en.xliff](https://github.com/ViennaRSS/vienna-rss/Localizations/en.xliff) and submit a pull request
 
 Crowdin will monitor the XLIFF file and add the new strings to the database.
 
