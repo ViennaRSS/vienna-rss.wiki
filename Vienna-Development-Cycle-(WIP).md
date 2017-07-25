@@ -67,7 +67,7 @@ It is developer's choice to either submit a pull request into `testing` or reque
 
 `testing` is __not a very stable__ branch. It gets new features at regular intervals, but some of them might be disabled or cancelled if it is judged that these features (or any other feature they rely on) require more work. It is therefore recommended that developers document in their pull requests which recent features they rely on, and developers should have in mind mechanisms allowing their pull requests to be reverted and represented later.
 
-Once approved, pull requests of branches into `testing` should be rebased before being merged. The same applies for bug fixes being merged into `merged`. This makes the commit history much clearer, simplifies search of roots of bugs and considerably eases the reversal of modifications.
+Once approved, pull requests of branches into `testing` should be rebased before being merged. The same applies for bug fixes being merged into `master`. This makes the commit history much clearer, simplifies search of the root of bugs and considerably eases the reversal of modifications.
 
 ## 5. Typical lifecycle of a release
 
