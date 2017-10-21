@@ -1,4 +1,4 @@
-This is a draft inspired mainly by [Firefox](https://mozilla.github.io/process-releases/draft/development_overview/) and [Mira](https://github.com/MiraGeoscience/developmentCycle/wiki/Branching) processes, but it has been simplified to fit the size of the ViennaRSS team. If this proposal is adopted, additional adaptations of texts on `[Release Instructions](https://github.com/ViennaRSS/vienna-rss/blob/master/Release%20Instructions.md)` and [everyday workflow](https://github.com/ViennaRSS/vienna-rss/wiki/Good-manners-with-Git) will have to be done.
+This is a draft inspired mainly by [Firefox](https://mozilla.github.io/process-releases/draft/development_overview/) and [Mira](https://github.com/MiraGeoscience/developmentCycle/wiki/Branching) processes, but it has been simplified to fit the size of the ViennaRSS team. If this proposal is adopted, additional adaptations of texts on [Release Instructions](https://github.com/ViennaRSS/vienna-rss/blob/master/Release%20Instructions.md) and [everyday workflow](https://github.com/ViennaRSS/vienna-rss/wiki/Good-manners-with-Git) will have to be done.
 
 ## 1. Labelling of issues
 
@@ -105,6 +105,6 @@ The new version number X.X.0 is tagged and uploaded.
 
 ## 5. Tidying up
 
-It is advised that maintainers of `dev-`_dddd_ branches rebase them regularly on current `testing`.
+It is advised that maintainers of `dev-`_dddd_ branches rebase them regularly on current `master`.
 
 `dev-`_dddd_ branches stalled for 4 months or more will be deleted from the ViennaRSS/vienna-rss repository without prior warning.
