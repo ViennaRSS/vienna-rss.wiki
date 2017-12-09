@@ -28,6 +28,9 @@ As a general rule, merges into `stable` should be done from `master`.
 
 Changes to solve anything else than __bugs__ are NEVER directly added to `stable`. 
 
+There is also a `localizations` branch where Crowdin updates are pushed. The role of this branch can be seen in [Updating localizations](https://github.com/ViennaRSS/vienna-rss/wiki/Updating-localizations).
+
+
 ## 3. Principles of the development cycle
 
 The development cycle is two months, the first month being focused on modernization work or addition of features and the second month being focused on stabilization. 
@@ -38,7 +41,7 @@ Betas of the future X.X.0 version should be build after significant evolutions o
 
 ### 3.1 Treatment of critical bugs
 
-Solutions for critical bugs can be pulled directly into `stable`. Whenever multiple solutions are proposed, the solution having the least impact on existing `stable` code will be privileged and it will be applied as soon as possible.
+Solutions for critical bugs are pulled directly into `stable`. Whenever multiple solutions are proposed, the solution having the least impact on existing `stable` code will be privileged and it will be applied as soon as possible.
 
 Longer term solutions can still be proposed, but they will have to go through the `master` stage.  
 The logic behind this is that once the bug in itself is closed, anything else — even if it is related to the bug — should be considered as an improvement request.
