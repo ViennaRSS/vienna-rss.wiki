@@ -1,4 +1,4 @@
-This is a draft inspired mainly by [Firefox](https://mozilla.github.io/process-releases/draft/development_overview/) and [Mira](https://github.com/MiraGeoscience/developmentCycle/wiki/Branching) processes, but it has been simplified to fit the size of the ViennaRSS team. If this proposal is adopted, additional adaptations of texts on [Release Instructions](https://github.com/ViennaRSS/vienna-rss/blob/master/Release%20Instructions.md) and [everyday workflow](https://github.com/ViennaRSS/vienna-rss/wiki/Good-manners-with-Git) will have to be done.
+This is inspired mainly by [Firefox](https://mozilla.github.io/process-releases/draft/development_overview/) and [Mira](https://github.com/MiraGeoscience/developmentCycle/wiki/Branching) processes, but it has been simplified to fit the size of the ViennaRSS team.
 
 ## 1. Labelling of issues
 
@@ -37,7 +37,7 @@ The development cycle is two months, the first month being focused on modernizat
 
 The end of the development cycle and the release of a new X.X.0 version should occur on last Sundays of January, March, May, July, September and November.
 
-Betas of the future X.X.0 version should be build after significant evolutions of `master`; they are to be expected at least on last Sundays of February, April, June, October and December (unless nothing new has occurred in between…).
+Betas of the future X.X.0 version should be build after significant evolutions of `master`; they are to be expected at least on last Sundays of February, April, June, August, October and December (unless nothing new has occurred in between…).
 
 ### 3.1 Treatment of critical bugs
 
@@ -102,7 +102,7 @@ Betas should be frequently build and uploaded.
 The release administration group make a review of `master`. The removal of a feature from `master` should remain exceptional (last minute efforts to fix or work around residual bugs will generally be preferred), but it cannot be completely excluded (if this might arise, the cancellation would be done by an additional pull request into `master`).
 
 Final localized strings are reimported from Crowdin.  
-`CHANGES` and `notes.html` files are updated, then `master` is merged into `stable` (any conflict should be solved by preserving changes made in `master`).
+`CHANGES` and `notes.html` files are updated, then `master` is merged into `stable` (any conflict should be solved by preserving changes made in `master`: combinations of `git merge -s recursive -X theirs --squash -e [<tree-ish>]` and `git checkout --theirs [<tree-ish>] [<paths>...]` with `stable` being the current branch might be handy).
 
 The new version number X.X.0 is tagged and uploaded.
 
