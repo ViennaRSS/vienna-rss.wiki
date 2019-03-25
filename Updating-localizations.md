@@ -1,8 +1,8 @@
 ### Rules
-- Never update \*.strings files manually.
-- Always update the source files first.
-- Use Xcode's XLIFF export/import capabilities.
-- Keep [Crowdin](https://crowdin.com/project/vienna-rss) up to date.
+- Never update \*.strings files manually
+- Always update the source files first
+- Use Xcode's XLIFF export/import capabilities
+- Keep [Crowdin](https://crowdin.com/project/vienna-rss) up to date
 
 ### Adding new strings for localization
 1. Make the changes to the source files
@@ -13,13 +13,12 @@
    2. Select "Editor" → "Export For Localization…" in the menu
    3. Select "Include: Development Language Only" in the save panel
 3. Commit the exported en.xliff file to [Localizations/en.xliff](https://github.com/ViennaRSS/vienna-rss/Localizations/en.xliff) and submit a pull request
-
-Crowdin will monitor the XLIFF file and add the new strings to the database.
+4. Upload the updated en.xliff file to Crowdin
 
 ### Importing localized strings
 1. Update and build the localizations at [Crowdin](https://crowdin.com/project/vienna-rss)
 2. Merge Crowdin's pull request containing the updated XLIFF files
-3. Run the update_localizations.rb script to import the XLIFF into the project
+3. Run `make localize` from the project root to import the XLIFF files into the project
 
 ### Changing NSLocalizedString keys
 1. Follow the export instructions [above](#adding-new-strings-for-localization)
