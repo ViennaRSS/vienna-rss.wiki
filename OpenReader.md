@@ -1,6 +1,12 @@
+When the demise of GoogleReader was announced in April 2013, many developers came to the consensus that synchronization of feeds between various applications should best be achieved through a reimplementation of the GoogleReader API. Changes were supposed to be minimal, essentially going back from OAuth authentication to ClientLogin.
+
+The "not so new" API was rechristened OpenReader, essentially for copyright reasons. The original API was never publicly released or documented, but we tend to consider [the documentation set by FeedHQ developers](https://feedhq.readthedocs.io/en/latest/api/index.html) as the reference documentation for OpenReader.
+
+ 
+
 - Base URL: `https://<hostname>/reader/api/0/`
 - Queries:
-  - `ot`: 
+  - `ot`: startEpoch
   - `n`: 500, 1000
 
  stream/contents/feed/<feedID>?client=<client>&comments=false&likes=false<queries>&ck=<timestamp>&output=json
