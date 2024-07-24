@@ -10,11 +10,11 @@ Vienna's localisable strings are at the following locations:
    - Predicate.strings (Base.lproj only)
 2. Build the project to update the \*.xcstrings files
 3. Commit the changes and submit a pull request
-4. Select the Vienna project in Xcode and go to File → Packages → ExpandPredicateLocalizations
-5. Upload the updated \*.xcstrings or _expanded_ Predicate.strings (Base.lproj only) files to [Crowdin](https://crowdin.com/project/vienna-rss/sources/files)
+4. If changes were made to Predicate.strings, select the Vienna project in Xcode and go to File → Packages → ExpandPredicateLocalizations
+5. Upload the \*.xcstrings or _expanded_ Predicate.strings (Base.lproj only) files that were changed to [Crowdin](https://crowdin.com/project/vienna-rss/sources/files)
 
 > [!IMPORTANT]
-> Do not forget to use ExpandPredicateLocalizations before uploading the Predicate.strings file.
+> Do not forget to use ExpandPredicateLocalizations if you are uploading Predicate.strings files.
 
 ### Importing localised strings from Crowdin
 1. Use "Build & Download" at [Crowdin](https://crowdin.com/project/vienna-rss/translations)
@@ -24,7 +24,7 @@ Vienna's localisable strings are at the following locations:
 5. Commit the changes and submit a pull request
 
 > [!IMPORTANT]
-> Do not forget to use CombinePredicateLocalizations before committing the changes.
+> Do not forget to use CombinePredicateLocalizations before committing the changes to Predicate.strings files
 
 ### Maintaining Predicate.strings files
 Predicate.strings contains localisable formatting strings that are generated and used by NSPredicateEditor. If any changes are made to SmartFolder's NSPredicateEditor templates (`‑[SmartFolder prepareTemplates]`) then you probably have to generate new localisable strings. NSPredicateEditor can generate these strings for you. You can access these when you go to the smart-folder editor in a development build of Vienna. There you select Development Options → Log Formatting Strings to generate new localisable strings for all predicates.
