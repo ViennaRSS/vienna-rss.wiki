@@ -2,23 +2,25 @@ Vienna's localisable strings are at the following locations:
 - `Vienna/Interfaces/mul.lproj/*.xcstrings`
 - `Vienna/Resources/*.xcstrings`
 - `Vienna/Resources/*.lproj/Predicate.strings`
+- `Vienna Help/Resources/*.lproj/*.html`
 
 ### Adding, changing or removing strings for localisation 
-1. Make the changes to the source files
+1. Make the changes to the source strings
    - NSLocalizedString in \*.m or \*.swift
-   - Strings in Interface Builder
+   - Labels or titles in Interface Builder
    - Predicate.strings (Base.lproj only)
+   - \*.html in Vienna Help (en.lproj only)
 2. Build the project to update the \*.xcstrings files
 3. Commit the changes and submit a pull request
-4. If changes were made to Predicate.strings, select the Vienna project in Xcode and go to File → Packages → ExpandPredicateLocalizations
-5. Upload the \*.xcstrings or _expanded_ Predicate.strings (Base.lproj only) files that were changed to [Crowdin](https://crowdin.com/project/vienna-rss/sources/files)
+4. If changes were made to Predicate.strings files, select the Vienna project in Xcode and go to File → Packages → ExpandPredicateLocalizations
+5. Upload the updated \*.xcstrings, _expanded_ Predicate.strings (Base.lproj only) or \*.html files (en.lproj in Vienna Help only) to [Crowdin](https://crowdin.com/project/vienna-rss/sources/files)
 
 > [!IMPORTANT]
 > Do not forget to use ExpandPredicateLocalizations if you are uploading Predicate.strings files.
 
 ### Importing localised strings from Crowdin
 1. Use "Build & Download" at [Crowdin](https://crowdin.com/project/vienna-rss/translations)
-2. Replace the downloaded \*.xcstrings or Predicate.strings files
+2. Replace the downloaded \*.xcstrings, Predicate.strings or \*.html files (Vienna Help)
 3. Select the Vienna project in Xcode and go to File → Packages → CombinePredicateLocalizations
 4. Build the project
 5. Commit the changes and submit a pull request
