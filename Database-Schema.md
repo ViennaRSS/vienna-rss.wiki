@@ -62,8 +62,8 @@ The Messages table is where all articles are stored.
 | title | 12 | The message title. This is the first line of a comment for services where comments have no explicit subject line. |
 | sender | 12 | The name of the person who posted this message. |
 | link | 12 | The link associated with this article. Typically the URL of the original article on the web. |
-| createddate | 13 | The date when the article was first created in the database. |
-| date | 12 | The date of the message expressed as the number of seconds offset since 1st January 1970, 00:00 GMT. |
+| createddate | 13 | The date when the article was first published.<br>Formerly (until Vienna 3.9.2), the system date when the article was first added in the database.<br>Expressed as the number of seconds offset since 1st January 1970, 00:00 GMT. |
+| date | 12 | The date when the article was last updated by the publisher.<br>Formerly (until Vienna 3.9.2), the most recent date attached to the message (either publication date or update date).<br>Expressed as the number of seconds offset since 1st January 1970, 00:00 GMT. |
 | text | 12 | The message text. This is pretty much a blob of text that may or may not have HTML within it. |
 | revised\_flag | 16 | A Boolean that is YES if the message was revised, NO otherwise. Revised articles are those that changed in the feed after they were first retrieved. |
 | enclosuredownloaded\_flag | 17 | Not used, always set to 0. |
