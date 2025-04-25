@@ -1,29 +1,36 @@
 Vienna's localisable strings are at the following locations:
 - `Vienna/Interfaces/mul.lproj/*.xcstrings`
 - `Vienna/Resources/*.xcstrings`
-- `Vienna/Resources/*.lproj/Predicate.strings`
-- `Vienna Help/Resources/*.lproj/*.html`
+- `Vienna/Resources/Base.lproj/Predicate.strings`
+- `Vienna/SharedSupport/Plugins/*.viennaplugin/en.lproj/InfoPlist.strings`
+- `Vienna Help/Resources/en.lproj/*.html`
+- `Vienna Help/Resources/InfoPlist.xcstrings`
 
 ### Adding, changing or removing strings for localisation 
 1. Make the changes to the source strings
    - NSLocalizedString in \*.m or \*.swift
    - Labels or titles in Interface Builder
+   - InfoPlist.strings (en.lproj only)
    - Predicate.strings (Base.lproj only)
    - \*.html in Vienna Help (en.lproj only)
+   - InfoPlist.xcstrings
 2. Build the project to update the \*.xcstrings files
 3. Commit the changes and submit a pull request
 4. If changes were made to Predicate.strings files, select the Vienna project in Xcode and go to File → Packages → ExpandPredicateLocalizations
-5. Upload the updated \*.xcstrings, _expanded_ Predicate.strings (Base.lproj only) or \*.html files (en.lproj in Vienna Help only) to [Crowdin](https://crowdin.com/project/vienna-rss/sources/files)
+5. Upload the updated source strings to Crowdin, using
+   - [Crowdin.com](https://crowdin.com/project/vienna-rss/sources/files) (web client)
+   - [Crowdin CLI](#crowdin-cli)
 
 > [!IMPORTANT]
 > Do not forget to use ExpandPredicateLocalizations if you are uploading Predicate.strings files.
 
 ### Importing localised strings from Crowdin
-1. Use "Build & Download" at [Crowdin](https://crowdin.com/project/vienna-rss/translations)
-2. Replace the downloaded \*.xcstrings, Predicate.strings or \*.html files (Vienna Help)
-3. Select the Vienna project in Xcode and go to File → Packages → CombinePredicateLocalizations
-4. Build the project
-5. Commit the changes and submit a pull request
+1. Build and download from Crowdin, using
+   - "Build & Download" at [Crowdin](https://crowdin.com/project/vienna-rss/translations) and manually replace the downloaded files. 
+   - [Crowdin CLI](#crowdin-cli)
+2. Select the Vienna project in Xcode and go to File → Packages → CombinePredicateLocalizations
+3. Build the project
+4. Commit the changes and submit a pull request
 
 > [!IMPORTANT]
 > Do not forget to use CombinePredicateLocalizations before committing the changes to Predicate.strings files
@@ -54,3 +61,16 @@ Vienna has three Swift Package plug-ins available to help with Predicate.strings
 - CombinePredicateLocalizations: This will merge formatting strings together and makes it easier to see how complex the user interface might be.
 - ExpandPredicateLocalizations: This will undo CombinePredicateLocalizations and show each each formatting string as its own localised strings.
 - ComparePredicateLocalizations: This will compare the Predicate.strings of Base.lproj to localised Predicate.strings and check for inconsistencies.
+
+### Crowdin CLI
+Crowdin CLI can be installed via Homebrew (`% brew install crowdin`). It uses the crowdin.yml file in the project root to find files that should be uploaded and determine the paths of downloaded translated files. Crowdin CLI will ask for authorisation first and generate an API token for you. This token should be saved in the environment variable `CROWDIN_PERSONAL_TOKEN`.
+
+> [!IMPORTANT]
+> Make sure that crowdin.yml is correctly configured, especially the files list, before you attempt to upload or download files.
+
+Common commands:
+- `% crowdin config sources` (lists all source files in the project that match the files list in crowdin.yml)
+- `% crowdin config translations` (lists all translated files on Crowdin that match the files list in crowdin.yml)
+- `% crowdin config lint` (validates crowdin.yml)
+- `% crowdin upload sources` (uploads source files that match the files list in crowdin.yml)
+- `% crowdin download translations` (downloads translated files that match the files list in crowdin.yml, you might have to add `--skip-untranslated-files` and/or `--skip-untranslated-strings` arguments)
