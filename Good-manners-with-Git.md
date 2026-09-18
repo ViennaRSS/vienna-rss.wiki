@@ -37,6 +37,14 @@ There are often problems with Git and Github on getting the correct commits into
      `cd vienna-rss`  
      `git remote add ViennaRSS git@github.com:ViennaRSS/vienna-rss.git`
 
+#### Getting a more accurate history of Vienna RSS
+
+Running these commands is advised to enhance the output of tools like `git blame` or `git log`:
+````
+git fetch --tags --prune --prune-tags ViennaRSS
+git fetch ViennaRSS '+refs/replace/*:refs/replace/*'
+````
+
 ### Day to day work
 
 * __Always keep the master branch clean. Never do any work/commits there.__
